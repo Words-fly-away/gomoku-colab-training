@@ -1,0 +1,2522 @@
+{
+  "generatedAt": "2026-12-27T22:19:25.101Z",
+  "rules": "15x15 freestyle Gomoku; black first; five in a row wins",
+  "research": "Hybrid policy prior + threat-space hard constraints + lightweight PUCT self-play adaptation",
+  "blackEngine": "Hybrid-PUCT 黑方",
+  "whiteEngine": "Hybrid-PUCT 白方",
+  "blackFinal": {
+    "generation": 2,
+    "sims": 10,
+    "weights": {
+      "winPoint": 240000,
+      "oppWinPenalty": 1141000,
+      "doubleThreat": 1200000,
+      "center": 3,
+      "policy": 1,
+      "mcts": 0.6500000000000001,
+      "defense": 1.5
+    }
+  },
+  "whiteFinal": {
+    "generation": 18,
+    "sims": 18,
+    "weights": {
+      "winPoint": 240000,
+      "oppWinPenalty": 2500000,
+      "doubleThreat": 1200000,
+      "center": 3,
+      "policy": 1,
+      "mcts": 1.2,
+      "defense": 5
+    }
+  },
+  "summary": [
+    {
+      "round": 1,
+      "winner": "白",
+      "moves": 12,
+      "blackGeneration": 0,
+      "whiteGeneration": 0,
+      "finish": "Hybrid 直取胜点",
+      "tail": "5.黑F8 6.白G6 7.黑E8 8.白D8 9.黑G9 10.白J9 11.黑F5 12.白K10"
+    },
+    {
+      "round": 2,
+      "winner": "黑",
+      "moves": 9,
+      "blackGeneration": 1,
+      "whiteGeneration": 0,
+      "finish": "Hybrid 直取胜点",
+      "tail": "2.白H8 3.黑H7 4.白G7 5.黑I6 6.白F6 7.黑F9 8.白J5 9.黑E10"
+    },
+    {
+      "round": 3,
+      "winner": "黑",
+      "moves": 9,
+      "blackGeneration": 1,
+      "whiteGeneration": 1,
+      "finish": "Hybrid 直取胜点",
+      "tail": "2.白H8 3.黑G8 4.白G7 5.黑I6 6.白F6 7.黑F9 8.白J5 9.黑E10"
+    },
+    {
+      "round": 4,
+      "winner": "黑",
+      "moves": 9,
+      "blackGeneration": 1,
+      "whiteGeneration": 2,
+      "finish": "Hybrid 直取胜点",
+      "tail": "2.白H8 3.黑H7 4.白G7 5.黑G6 6.白H5 7.黑J9 8.白F5 9.黑K10"
+    },
+    {
+      "round": 5,
+      "winner": "黑",
+      "moves": 9,
+      "blackGeneration": 1,
+      "whiteGeneration": 3,
+      "finish": "Hybrid 直取胜点",
+      "tail": "2.白H8 3.黑G8 4.白G7 5.黑F7 6.白H6 7.黑I10 8.白E6 9.黑J11"
+    },
+    {
+      "round": 6,
+      "winner": "黑",
+      "moves": 9,
+      "blackGeneration": 1,
+      "whiteGeneration": 4,
+      "finish": "Hybrid 直取胜点",
+      "tail": "2.白H8 3.黑H7 4.白G8 5.黑I7 6.白I8 7.黑F7 8.白E7 9.黑J7"
+    },
+    {
+      "round": 7,
+      "winner": "黑",
+      "moves": 9,
+      "blackGeneration": 1,
+      "whiteGeneration": 5,
+      "finish": "Hybrid 直取胜点",
+      "tail": "2.白H8 3.黑I8 4.白H7 5.黑I7 6.白H6 7.黑I6 8.白I5 9.黑I10"
+    },
+    {
+      "round": 8,
+      "winner": "黑",
+      "moves": 9,
+      "blackGeneration": 1,
+      "whiteGeneration": 6,
+      "finish": "Hybrid 直取胜点",
+      "tail": "2.白H8 3.黑H7 4.白G8 5.黑G7 6.白I8 7.黑F7 8.白E7 9.黑J7"
+    },
+    {
+      "round": 9,
+      "winner": "黑",
+      "moves": 9,
+      "blackGeneration": 1,
+      "whiteGeneration": 7,
+      "finish": "Hybrid 直取胜点",
+      "tail": "2.白H8 3.黑G8 4.白H7 5.黑G7 6.白H6 7.黑G6 8.白G5 9.黑G10"
+    },
+    {
+      "round": 10,
+      "winner": "黑",
+      "moves": 9,
+      "blackGeneration": 1,
+      "whiteGeneration": 8,
+      "finish": "Hybrid 直取胜点",
+      "tail": "2.白H8 3.黑G7 4.白H7 5.黑H6 6.白G6 7.黑I5 8.白J4 9.黑E9"
+    },
+    {
+      "round": 11,
+      "winner": "白",
+      "moves": 12,
+      "blackGeneration": 1,
+      "whiteGeneration": 9,
+      "finish": "Hybrid 直取胜点",
+      "tail": "5.黑F8 6.白G6 7.黑E8 8.白D8 9.黑G9 10.白J9 11.黑F5 12.白K10"
+    },
+    {
+      "round": 12,
+      "winner": "黑",
+      "moves": 9,
+      "blackGeneration": 2,
+      "whiteGeneration": 9,
+      "finish": "Hybrid 直取胜点",
+      "tail": "2.白H8 3.黑H7 4.白G7 5.黑I6 6.白F6 7.黑F9 8.白J5 9.黑E10"
+    },
+    {
+      "round": 13,
+      "winner": "黑",
+      "moves": 9,
+      "blackGeneration": 2,
+      "whiteGeneration": 10,
+      "finish": "Hybrid 直取胜点",
+      "tail": "2.白H8 3.黑G8 4.白G7 5.黑I6 6.白F6 7.黑F9 8.白J5 9.黑E10"
+    },
+    {
+      "round": 14,
+      "winner": "黑",
+      "moves": 9,
+      "blackGeneration": 2,
+      "whiteGeneration": 11,
+      "finish": "Hybrid 直取胜点",
+      "tail": "2.白H8 3.黑H7 4.白G7 5.黑G6 6.白H5 7.黑J9 8.白F5 9.黑K10"
+    },
+    {
+      "round": 15,
+      "winner": "黑",
+      "moves": 9,
+      "blackGeneration": 2,
+      "whiteGeneration": 12,
+      "finish": "Hybrid 直取胜点",
+      "tail": "2.白H8 3.黑G8 4.白G7 5.黑F7 6.白H6 7.黑I10 8.白E6 9.黑J11"
+    },
+    {
+      "round": 16,
+      "winner": "黑",
+      "moves": 9,
+      "blackGeneration": 2,
+      "whiteGeneration": 13,
+      "finish": "Hybrid 直取胜点",
+      "tail": "2.白H8 3.黑H7 4.白G8 5.黑I7 6.白I8 7.黑F7 8.白E7 9.黑J7"
+    },
+    {
+      "round": 17,
+      "winner": "黑",
+      "moves": 9,
+      "blackGeneration": 2,
+      "whiteGeneration": 14,
+      "finish": "Hybrid 直取胜点",
+      "tail": "2.白H8 3.黑I8 4.白H7 5.黑I7 6.白H6 7.黑I6 8.白I5 9.黑I10"
+    },
+    {
+      "round": 18,
+      "winner": "黑",
+      "moves": 9,
+      "blackGeneration": 2,
+      "whiteGeneration": 15,
+      "finish": "Hybrid 直取胜点",
+      "tail": "2.白H8 3.黑H7 4.白G8 5.黑G7 6.白I8 7.黑F7 8.白E7 9.黑J7"
+    },
+    {
+      "round": 19,
+      "winner": "黑",
+      "moves": 9,
+      "blackGeneration": 2,
+      "whiteGeneration": 16,
+      "finish": "Hybrid 直取胜点",
+      "tail": "2.白H8 3.黑G8 4.白H7 5.黑G7 6.白H6 7.黑G6 8.白G5 9.黑G10"
+    },
+    {
+      "round": 20,
+      "winner": "黑",
+      "moves": 9,
+      "blackGeneration": 2,
+      "whiteGeneration": 17,
+      "finish": "Hybrid 直取胜点",
+      "tail": "2.白H8 3.黑G7 4.白H7 5.黑H6 6.白G6 7.黑I5 8.白J4 9.黑E9"
+    }
+  ],
+  "games": [
+    {
+      "round": 1,
+      "winner": 2,
+      "plies": 12,
+      "reason": "Hybrid 直取胜点",
+      "blackLevel": 0,
+      "whiteEvolution": {
+        "generation": 0,
+        "sims": 8,
+        "weights": {
+          "winPoint": 240000,
+          "oppWinPenalty": 900000,
+          "doubleThreat": 1200000,
+          "center": 3,
+          "policy": 1,
+          "mcts": 0.55,
+          "defense": 1
+        }
+      },
+      "history": [
+        {
+          "ply": 1,
+          "color": 1,
+          "move": [
+            7,
+            7
+          ],
+          "coord": "H8",
+          "reason": "开局定式"
+        },
+        {
+          "ply": 2,
+          "color": 2,
+          "move": [
+            6,
+            7
+          ],
+          "coord": "H7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 3,
+          "color": 1,
+          "move": [
+            7,
+            6
+          ],
+          "coord": "G8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 4,
+          "color": 2,
+          "move": [
+            7,
+            8
+          ],
+          "coord": "I8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 5,
+          "color": 1,
+          "move": [
+            7,
+            5
+          ],
+          "coord": "F8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 6,
+          "color": 2,
+          "move": [
+            5,
+            6
+          ],
+          "coord": "G6",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 7,
+          "color": 1,
+          "move": [
+            7,
+            4
+          ],
+          "coord": "E8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 8,
+          "color": 2,
+          "move": [
+            7,
+            3
+          ],
+          "coord": "D8",
+          "reason": "Hybrid 封堵直接胜点"
+        },
+        {
+          "ply": 9,
+          "color": 1,
+          "move": [
+            8,
+            6
+          ],
+          "coord": "G9",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 10,
+          "color": 2,
+          "move": [
+            8,
+            9
+          ],
+          "coord": "J9",
+          "reason": "Hybrid 制造双重威胁"
+        },
+        {
+          "ply": 11,
+          "color": 1,
+          "move": [
+            4,
+            5
+          ],
+          "coord": "F5",
+          "reason": "Hybrid 封堵直接胜点"
+        },
+        {
+          "ply": 12,
+          "color": 2,
+          "move": [
+            9,
+            10
+          ],
+          "coord": "K10",
+          "reason": "Hybrid 直取胜点"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "winner": 1,
+      "plies": 9,
+      "reason": "Hybrid 直取胜点",
+      "blackLevel": 1,
+      "whiteEvolution": {
+        "generation": 0,
+        "sims": 8,
+        "weights": {
+          "winPoint": 240000,
+          "oppWinPenalty": 900000,
+          "doubleThreat": 1200000,
+          "center": 3,
+          "policy": 1,
+          "mcts": 0.55,
+          "defense": 1
+        }
+      },
+      "history": [
+        {
+          "ply": 1,
+          "color": 1,
+          "move": [
+            7,
+            6
+          ],
+          "coord": "G8",
+          "reason": "开局定式"
+        },
+        {
+          "ply": 2,
+          "color": 2,
+          "move": [
+            7,
+            7
+          ],
+          "coord": "H8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 3,
+          "color": 1,
+          "move": [
+            6,
+            7
+          ],
+          "coord": "H7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 4,
+          "color": 2,
+          "move": [
+            6,
+            6
+          ],
+          "coord": "G7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 5,
+          "color": 1,
+          "move": [
+            5,
+            8
+          ],
+          "coord": "I6",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 6,
+          "color": 2,
+          "move": [
+            5,
+            5
+          ],
+          "coord": "F6",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 7,
+          "color": 1,
+          "move": [
+            8,
+            5
+          ],
+          "coord": "F9",
+          "reason": "Hybrid 制造双重威胁"
+        },
+        {
+          "ply": 8,
+          "color": 2,
+          "move": [
+            4,
+            9
+          ],
+          "coord": "J5",
+          "reason": "Hybrid 封堵直接胜点"
+        },
+        {
+          "ply": 9,
+          "color": 1,
+          "move": [
+            9,
+            4
+          ],
+          "coord": "E10",
+          "reason": "Hybrid 直取胜点"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "winner": 1,
+      "plies": 9,
+      "reason": "Hybrid 直取胜点",
+      "blackLevel": 1,
+      "whiteEvolution": {
+        "generation": 1,
+        "sims": 9,
+        "weights": {
+          "winPoint": 240000,
+          "oppWinPenalty": 1020500,
+          "doubleThreat": 1200000,
+          "center": 3,
+          "policy": 1,
+          "mcts": 0.6000000000000001,
+          "defense": 1.25
+        }
+      },
+      "history": [
+        {
+          "ply": 1,
+          "color": 1,
+          "move": [
+            6,
+            7
+          ],
+          "coord": "H7",
+          "reason": "开局定式"
+        },
+        {
+          "ply": 2,
+          "color": 2,
+          "move": [
+            7,
+            7
+          ],
+          "coord": "H8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 3,
+          "color": 1,
+          "move": [
+            7,
+            6
+          ],
+          "coord": "G8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 4,
+          "color": 2,
+          "move": [
+            6,
+            6
+          ],
+          "coord": "G7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 5,
+          "color": 1,
+          "move": [
+            5,
+            8
+          ],
+          "coord": "I6",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 6,
+          "color": 2,
+          "move": [
+            5,
+            5
+          ],
+          "coord": "F6",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 7,
+          "color": 1,
+          "move": [
+            8,
+            5
+          ],
+          "coord": "F9",
+          "reason": "Hybrid 制造双重威胁"
+        },
+        {
+          "ply": 8,
+          "color": 2,
+          "move": [
+            4,
+            9
+          ],
+          "coord": "J5",
+          "reason": "Hybrid 封堵直接胜点"
+        },
+        {
+          "ply": 9,
+          "color": 1,
+          "move": [
+            9,
+            4
+          ],
+          "coord": "E10",
+          "reason": "Hybrid 直取胜点"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "winner": 1,
+      "plies": 9,
+      "reason": "Hybrid 直取胜点",
+      "blackLevel": 1,
+      "whiteEvolution": {
+        "generation": 2,
+        "sims": 10,
+        "weights": {
+          "winPoint": 240000,
+          "oppWinPenalty": 1141000,
+          "doubleThreat": 1200000,
+          "center": 3,
+          "policy": 1,
+          "mcts": 0.6500000000000001,
+          "defense": 1.5
+        }
+      },
+      "history": [
+        {
+          "ply": 1,
+          "color": 1,
+          "move": [
+            7,
+            8
+          ],
+          "coord": "I8",
+          "reason": "开局定式"
+        },
+        {
+          "ply": 2,
+          "color": 2,
+          "move": [
+            7,
+            7
+          ],
+          "coord": "H8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 3,
+          "color": 1,
+          "move": [
+            6,
+            7
+          ],
+          "coord": "H7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 4,
+          "color": 2,
+          "move": [
+            6,
+            6
+          ],
+          "coord": "G7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 5,
+          "color": 1,
+          "move": [
+            5,
+            6
+          ],
+          "coord": "G6",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 6,
+          "color": 2,
+          "move": [
+            4,
+            7
+          ],
+          "coord": "H5",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 7,
+          "color": 1,
+          "move": [
+            8,
+            9
+          ],
+          "coord": "J9",
+          "reason": "Hybrid 制造双重威胁"
+        },
+        {
+          "ply": 8,
+          "color": 2,
+          "move": [
+            4,
+            5
+          ],
+          "coord": "F5",
+          "reason": "Hybrid 封堵直接胜点"
+        },
+        {
+          "ply": 9,
+          "color": 1,
+          "move": [
+            9,
+            10
+          ],
+          "coord": "K10",
+          "reason": "Hybrid 直取胜点"
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "winner": 1,
+      "plies": 9,
+      "reason": "Hybrid 直取胜点",
+      "blackLevel": 1,
+      "whiteEvolution": {
+        "generation": 3,
+        "sims": 11,
+        "weights": {
+          "winPoint": 240000,
+          "oppWinPenalty": 1261500,
+          "doubleThreat": 1200000,
+          "center": 3,
+          "policy": 1,
+          "mcts": 0.7000000000000002,
+          "defense": 1.75
+        }
+      },
+      "history": [
+        {
+          "ply": 1,
+          "color": 1,
+          "move": [
+            8,
+            7
+          ],
+          "coord": "H9",
+          "reason": "开局定式"
+        },
+        {
+          "ply": 2,
+          "color": 2,
+          "move": [
+            7,
+            7
+          ],
+          "coord": "H8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 3,
+          "color": 1,
+          "move": [
+            7,
+            6
+          ],
+          "coord": "G8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 4,
+          "color": 2,
+          "move": [
+            6,
+            6
+          ],
+          "coord": "G7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 5,
+          "color": 1,
+          "move": [
+            6,
+            5
+          ],
+          "coord": "F7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 6,
+          "color": 2,
+          "move": [
+            5,
+            7
+          ],
+          "coord": "H6",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 7,
+          "color": 1,
+          "move": [
+            9,
+            8
+          ],
+          "coord": "I10",
+          "reason": "Hybrid 制造双重威胁"
+        },
+        {
+          "ply": 8,
+          "color": 2,
+          "move": [
+            5,
+            4
+          ],
+          "coord": "E6",
+          "reason": "Hybrid 封堵直接胜点"
+        },
+        {
+          "ply": 9,
+          "color": 1,
+          "move": [
+            10,
+            9
+          ],
+          "coord": "J11",
+          "reason": "Hybrid 直取胜点"
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "winner": 1,
+      "plies": 9,
+      "reason": "Hybrid 直取胜点",
+      "blackLevel": 1,
+      "whiteEvolution": {
+        "generation": 4,
+        "sims": 12,
+        "weights": {
+          "winPoint": 240000,
+          "oppWinPenalty": 1382000,
+          "doubleThreat": 1200000,
+          "center": 3,
+          "policy": 1,
+          "mcts": 0.7500000000000002,
+          "defense": 2
+        }
+      },
+      "history": [
+        {
+          "ply": 1,
+          "color": 1,
+          "move": [
+            6,
+            6
+          ],
+          "coord": "G7",
+          "reason": "开局定式"
+        },
+        {
+          "ply": 2,
+          "color": 2,
+          "move": [
+            7,
+            7
+          ],
+          "coord": "H8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 3,
+          "color": 1,
+          "move": [
+            6,
+            7
+          ],
+          "coord": "H7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 4,
+          "color": 2,
+          "move": [
+            7,
+            6
+          ],
+          "coord": "G8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 5,
+          "color": 1,
+          "move": [
+            6,
+            8
+          ],
+          "coord": "I7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 6,
+          "color": 2,
+          "move": [
+            7,
+            8
+          ],
+          "coord": "I8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 7,
+          "color": 1,
+          "move": [
+            6,
+            5
+          ],
+          "coord": "F7",
+          "reason": "Hybrid 制造双重威胁"
+        },
+        {
+          "ply": 8,
+          "color": 2,
+          "move": [
+            6,
+            4
+          ],
+          "coord": "E7",
+          "reason": "Hybrid 封堵直接胜点"
+        },
+        {
+          "ply": 9,
+          "color": 1,
+          "move": [
+            6,
+            9
+          ],
+          "coord": "J7",
+          "reason": "Hybrid 直取胜点"
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "winner": 1,
+      "plies": 9,
+      "reason": "Hybrid 直取胜点",
+      "blackLevel": 1,
+      "whiteEvolution": {
+        "generation": 5,
+        "sims": 13,
+        "weights": {
+          "winPoint": 240000,
+          "oppWinPenalty": 1502500,
+          "doubleThreat": 1200000,
+          "center": 3,
+          "policy": 1,
+          "mcts": 0.8000000000000003,
+          "defense": 2.25
+        }
+      },
+      "history": [
+        {
+          "ply": 1,
+          "color": 1,
+          "move": [
+            8,
+            8
+          ],
+          "coord": "I9",
+          "reason": "开局定式"
+        },
+        {
+          "ply": 2,
+          "color": 2,
+          "move": [
+            7,
+            7
+          ],
+          "coord": "H8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 3,
+          "color": 1,
+          "move": [
+            7,
+            8
+          ],
+          "coord": "I8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 4,
+          "color": 2,
+          "move": [
+            6,
+            7
+          ],
+          "coord": "H7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 5,
+          "color": 1,
+          "move": [
+            6,
+            8
+          ],
+          "coord": "I7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 6,
+          "color": 2,
+          "move": [
+            5,
+            7
+          ],
+          "coord": "H6",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 7,
+          "color": 1,
+          "move": [
+            5,
+            8
+          ],
+          "coord": "I6",
+          "reason": "Hybrid 制造双重威胁"
+        },
+        {
+          "ply": 8,
+          "color": 2,
+          "move": [
+            4,
+            8
+          ],
+          "coord": "I5",
+          "reason": "Hybrid 封堵直接胜点"
+        },
+        {
+          "ply": 9,
+          "color": 1,
+          "move": [
+            9,
+            8
+          ],
+          "coord": "I10",
+          "reason": "Hybrid 直取胜点"
+        }
+      ]
+    },
+    {
+      "round": 8,
+      "winner": 1,
+      "plies": 9,
+      "reason": "Hybrid 直取胜点",
+      "blackLevel": 1,
+      "whiteEvolution": {
+        "generation": 6,
+        "sims": 14,
+        "weights": {
+          "winPoint": 240000,
+          "oppWinPenalty": 1623000,
+          "doubleThreat": 1200000,
+          "center": 3,
+          "policy": 1,
+          "mcts": 0.8500000000000003,
+          "defense": 2.5
+        }
+      },
+      "history": [
+        {
+          "ply": 1,
+          "color": 1,
+          "move": [
+            6,
+            8
+          ],
+          "coord": "I7",
+          "reason": "开局定式"
+        },
+        {
+          "ply": 2,
+          "color": 2,
+          "move": [
+            7,
+            7
+          ],
+          "coord": "H8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 3,
+          "color": 1,
+          "move": [
+            6,
+            7
+          ],
+          "coord": "H7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 4,
+          "color": 2,
+          "move": [
+            7,
+            6
+          ],
+          "coord": "G8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 5,
+          "color": 1,
+          "move": [
+            6,
+            6
+          ],
+          "coord": "G7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 6,
+          "color": 2,
+          "move": [
+            7,
+            8
+          ],
+          "coord": "I8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 7,
+          "color": 1,
+          "move": [
+            6,
+            5
+          ],
+          "coord": "F7",
+          "reason": "Hybrid 制造双重威胁"
+        },
+        {
+          "ply": 8,
+          "color": 2,
+          "move": [
+            6,
+            4
+          ],
+          "coord": "E7",
+          "reason": "Hybrid 封堵直接胜点"
+        },
+        {
+          "ply": 9,
+          "color": 1,
+          "move": [
+            6,
+            9
+          ],
+          "coord": "J7",
+          "reason": "Hybrid 直取胜点"
+        }
+      ]
+    },
+    {
+      "round": 9,
+      "winner": 1,
+      "plies": 9,
+      "reason": "Hybrid 直取胜点",
+      "blackLevel": 1,
+      "whiteEvolution": {
+        "generation": 7,
+        "sims": 15,
+        "weights": {
+          "winPoint": 240000,
+          "oppWinPenalty": 1743500,
+          "doubleThreat": 1200000,
+          "center": 3,
+          "policy": 1,
+          "mcts": 0.9000000000000004,
+          "defense": 2.75
+        }
+      },
+      "history": [
+        {
+          "ply": 1,
+          "color": 1,
+          "move": [
+            8,
+            6
+          ],
+          "coord": "G9",
+          "reason": "开局定式"
+        },
+        {
+          "ply": 2,
+          "color": 2,
+          "move": [
+            7,
+            7
+          ],
+          "coord": "H8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 3,
+          "color": 1,
+          "move": [
+            7,
+            6
+          ],
+          "coord": "G8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 4,
+          "color": 2,
+          "move": [
+            6,
+            7
+          ],
+          "coord": "H7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 5,
+          "color": 1,
+          "move": [
+            6,
+            6
+          ],
+          "coord": "G7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 6,
+          "color": 2,
+          "move": [
+            5,
+            7
+          ],
+          "coord": "H6",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 7,
+          "color": 1,
+          "move": [
+            5,
+            6
+          ],
+          "coord": "G6",
+          "reason": "Hybrid 制造双重威胁"
+        },
+        {
+          "ply": 8,
+          "color": 2,
+          "move": [
+            4,
+            6
+          ],
+          "coord": "G5",
+          "reason": "Hybrid 封堵直接胜点"
+        },
+        {
+          "ply": 9,
+          "color": 1,
+          "move": [
+            9,
+            6
+          ],
+          "coord": "G10",
+          "reason": "Hybrid 直取胜点"
+        }
+      ]
+    },
+    {
+      "round": 10,
+      "winner": 1,
+      "plies": 9,
+      "reason": "Hybrid 直取胜点",
+      "blackLevel": 1,
+      "whiteEvolution": {
+        "generation": 8,
+        "sims": 16,
+        "weights": {
+          "winPoint": 240000,
+          "oppWinPenalty": 1864000,
+          "doubleThreat": 1200000,
+          "center": 3,
+          "policy": 1,
+          "mcts": 0.9500000000000004,
+          "defense": 3
+        }
+      },
+      "history": [
+        {
+          "ply": 1,
+          "color": 1,
+          "move": [
+            7,
+            5
+          ],
+          "coord": "F8",
+          "reason": "开局定式"
+        },
+        {
+          "ply": 2,
+          "color": 2,
+          "move": [
+            7,
+            7
+          ],
+          "coord": "H8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 3,
+          "color": 1,
+          "move": [
+            6,
+            6
+          ],
+          "coord": "G7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 4,
+          "color": 2,
+          "move": [
+            6,
+            7
+          ],
+          "coord": "H7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 5,
+          "color": 1,
+          "move": [
+            5,
+            7
+          ],
+          "coord": "H6",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 6,
+          "color": 2,
+          "move": [
+            5,
+            6
+          ],
+          "coord": "G6",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 7,
+          "color": 1,
+          "move": [
+            4,
+            8
+          ],
+          "coord": "I5",
+          "reason": "Hybrid 制造双重威胁"
+        },
+        {
+          "ply": 8,
+          "color": 2,
+          "move": [
+            3,
+            9
+          ],
+          "coord": "J4",
+          "reason": "Hybrid 封堵直接胜点"
+        },
+        {
+          "ply": 9,
+          "color": 1,
+          "move": [
+            8,
+            4
+          ],
+          "coord": "E9",
+          "reason": "Hybrid 直取胜点"
+        }
+      ]
+    },
+    {
+      "round": 11,
+      "winner": 2,
+      "plies": 12,
+      "reason": "Hybrid 直取胜点",
+      "blackLevel": 1,
+      "whiteEvolution": {
+        "generation": 9,
+        "sims": 17,
+        "weights": {
+          "winPoint": 240000,
+          "oppWinPenalty": 1984500,
+          "doubleThreat": 1200000,
+          "center": 3,
+          "policy": 1,
+          "mcts": 1.0000000000000004,
+          "defense": 3.25
+        }
+      },
+      "history": [
+        {
+          "ply": 1,
+          "color": 1,
+          "move": [
+            7,
+            7
+          ],
+          "coord": "H8",
+          "reason": "开局定式"
+        },
+        {
+          "ply": 2,
+          "color": 2,
+          "move": [
+            6,
+            7
+          ],
+          "coord": "H7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 3,
+          "color": 1,
+          "move": [
+            7,
+            6
+          ],
+          "coord": "G8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 4,
+          "color": 2,
+          "move": [
+            7,
+            8
+          ],
+          "coord": "I8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 5,
+          "color": 1,
+          "move": [
+            7,
+            5
+          ],
+          "coord": "F8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 6,
+          "color": 2,
+          "move": [
+            5,
+            6
+          ],
+          "coord": "G6",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 7,
+          "color": 1,
+          "move": [
+            7,
+            4
+          ],
+          "coord": "E8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 8,
+          "color": 2,
+          "move": [
+            7,
+            3
+          ],
+          "coord": "D8",
+          "reason": "Hybrid 封堵直接胜点"
+        },
+        {
+          "ply": 9,
+          "color": 1,
+          "move": [
+            8,
+            6
+          ],
+          "coord": "G9",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 10,
+          "color": 2,
+          "move": [
+            8,
+            9
+          ],
+          "coord": "J9",
+          "reason": "Hybrid 制造双重威胁"
+        },
+        {
+          "ply": 11,
+          "color": 1,
+          "move": [
+            4,
+            5
+          ],
+          "coord": "F5",
+          "reason": "Hybrid 封堵直接胜点"
+        },
+        {
+          "ply": 12,
+          "color": 2,
+          "move": [
+            9,
+            10
+          ],
+          "coord": "K10",
+          "reason": "Hybrid 直取胜点"
+        }
+      ]
+    },
+    {
+      "round": 12,
+      "winner": 1,
+      "plies": 9,
+      "reason": "Hybrid 直取胜点",
+      "blackLevel": 2,
+      "whiteEvolution": {
+        "generation": 9,
+        "sims": 17,
+        "weights": {
+          "winPoint": 240000,
+          "oppWinPenalty": 1984500,
+          "doubleThreat": 1200000,
+          "center": 3,
+          "policy": 1,
+          "mcts": 1.0000000000000004,
+          "defense": 3.25
+        }
+      },
+      "history": [
+        {
+          "ply": 1,
+          "color": 1,
+          "move": [
+            7,
+            6
+          ],
+          "coord": "G8",
+          "reason": "开局定式"
+        },
+        {
+          "ply": 2,
+          "color": 2,
+          "move": [
+            7,
+            7
+          ],
+          "coord": "H8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 3,
+          "color": 1,
+          "move": [
+            6,
+            7
+          ],
+          "coord": "H7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 4,
+          "color": 2,
+          "move": [
+            6,
+            6
+          ],
+          "coord": "G7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 5,
+          "color": 1,
+          "move": [
+            5,
+            8
+          ],
+          "coord": "I6",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 6,
+          "color": 2,
+          "move": [
+            5,
+            5
+          ],
+          "coord": "F6",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 7,
+          "color": 1,
+          "move": [
+            8,
+            5
+          ],
+          "coord": "F9",
+          "reason": "Hybrid 制造双重威胁"
+        },
+        {
+          "ply": 8,
+          "color": 2,
+          "move": [
+            4,
+            9
+          ],
+          "coord": "J5",
+          "reason": "Hybrid 封堵直接胜点"
+        },
+        {
+          "ply": 9,
+          "color": 1,
+          "move": [
+            9,
+            4
+          ],
+          "coord": "E10",
+          "reason": "Hybrid 直取胜点"
+        }
+      ]
+    },
+    {
+      "round": 13,
+      "winner": 1,
+      "plies": 9,
+      "reason": "Hybrid 直取胜点",
+      "blackLevel": 2,
+      "whiteEvolution": {
+        "generation": 10,
+        "sims": 18,
+        "weights": {
+          "winPoint": 240000,
+          "oppWinPenalty": 2105000,
+          "doubleThreat": 1200000,
+          "center": 3,
+          "policy": 1,
+          "mcts": 1.0500000000000005,
+          "defense": 3.5
+        }
+      },
+      "history": [
+        {
+          "ply": 1,
+          "color": 1,
+          "move": [
+            6,
+            7
+          ],
+          "coord": "H7",
+          "reason": "开局定式"
+        },
+        {
+          "ply": 2,
+          "color": 2,
+          "move": [
+            7,
+            7
+          ],
+          "coord": "H8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 3,
+          "color": 1,
+          "move": [
+            7,
+            6
+          ],
+          "coord": "G8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 4,
+          "color": 2,
+          "move": [
+            6,
+            6
+          ],
+          "coord": "G7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 5,
+          "color": 1,
+          "move": [
+            5,
+            8
+          ],
+          "coord": "I6",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 6,
+          "color": 2,
+          "move": [
+            5,
+            5
+          ],
+          "coord": "F6",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 7,
+          "color": 1,
+          "move": [
+            8,
+            5
+          ],
+          "coord": "F9",
+          "reason": "Hybrid 制造双重威胁"
+        },
+        {
+          "ply": 8,
+          "color": 2,
+          "move": [
+            4,
+            9
+          ],
+          "coord": "J5",
+          "reason": "Hybrid 封堵直接胜点"
+        },
+        {
+          "ply": 9,
+          "color": 1,
+          "move": [
+            9,
+            4
+          ],
+          "coord": "E10",
+          "reason": "Hybrid 直取胜点"
+        }
+      ]
+    },
+    {
+      "round": 14,
+      "winner": 1,
+      "plies": 9,
+      "reason": "Hybrid 直取胜点",
+      "blackLevel": 2,
+      "whiteEvolution": {
+        "generation": 11,
+        "sims": 18,
+        "weights": {
+          "winPoint": 240000,
+          "oppWinPenalty": 2225500,
+          "doubleThreat": 1200000,
+          "center": 3,
+          "policy": 1,
+          "mcts": 1.1000000000000005,
+          "defense": 3.75
+        }
+      },
+      "history": [
+        {
+          "ply": 1,
+          "color": 1,
+          "move": [
+            7,
+            8
+          ],
+          "coord": "I8",
+          "reason": "开局定式"
+        },
+        {
+          "ply": 2,
+          "color": 2,
+          "move": [
+            7,
+            7
+          ],
+          "coord": "H8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 3,
+          "color": 1,
+          "move": [
+            6,
+            7
+          ],
+          "coord": "H7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 4,
+          "color": 2,
+          "move": [
+            6,
+            6
+          ],
+          "coord": "G7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 5,
+          "color": 1,
+          "move": [
+            5,
+            6
+          ],
+          "coord": "G6",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 6,
+          "color": 2,
+          "move": [
+            4,
+            7
+          ],
+          "coord": "H5",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 7,
+          "color": 1,
+          "move": [
+            8,
+            9
+          ],
+          "coord": "J9",
+          "reason": "Hybrid 制造双重威胁"
+        },
+        {
+          "ply": 8,
+          "color": 2,
+          "move": [
+            4,
+            5
+          ],
+          "coord": "F5",
+          "reason": "Hybrid 封堵直接胜点"
+        },
+        {
+          "ply": 9,
+          "color": 1,
+          "move": [
+            9,
+            10
+          ],
+          "coord": "K10",
+          "reason": "Hybrid 直取胜点"
+        }
+      ]
+    },
+    {
+      "round": 15,
+      "winner": 1,
+      "plies": 9,
+      "reason": "Hybrid 直取胜点",
+      "blackLevel": 2,
+      "whiteEvolution": {
+        "generation": 12,
+        "sims": 18,
+        "weights": {
+          "winPoint": 240000,
+          "oppWinPenalty": 2346000,
+          "doubleThreat": 1200000,
+          "center": 3,
+          "policy": 1,
+          "mcts": 1.1500000000000006,
+          "defense": 4
+        }
+      },
+      "history": [
+        {
+          "ply": 1,
+          "color": 1,
+          "move": [
+            8,
+            7
+          ],
+          "coord": "H9",
+          "reason": "开局定式"
+        },
+        {
+          "ply": 2,
+          "color": 2,
+          "move": [
+            7,
+            7
+          ],
+          "coord": "H8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 3,
+          "color": 1,
+          "move": [
+            7,
+            6
+          ],
+          "coord": "G8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 4,
+          "color": 2,
+          "move": [
+            6,
+            6
+          ],
+          "coord": "G7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 5,
+          "color": 1,
+          "move": [
+            6,
+            5
+          ],
+          "coord": "F7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 6,
+          "color": 2,
+          "move": [
+            5,
+            7
+          ],
+          "coord": "H6",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 7,
+          "color": 1,
+          "move": [
+            9,
+            8
+          ],
+          "coord": "I10",
+          "reason": "Hybrid 制造双重威胁"
+        },
+        {
+          "ply": 8,
+          "color": 2,
+          "move": [
+            5,
+            4
+          ],
+          "coord": "E6",
+          "reason": "Hybrid 封堵直接胜点"
+        },
+        {
+          "ply": 9,
+          "color": 1,
+          "move": [
+            10,
+            9
+          ],
+          "coord": "J11",
+          "reason": "Hybrid 直取胜点"
+        }
+      ]
+    },
+    {
+      "round": 16,
+      "winner": 1,
+      "plies": 9,
+      "reason": "Hybrid 直取胜点",
+      "blackLevel": 2,
+      "whiteEvolution": {
+        "generation": 13,
+        "sims": 18,
+        "weights": {
+          "winPoint": 240000,
+          "oppWinPenalty": 2466500,
+          "doubleThreat": 1200000,
+          "center": 3,
+          "policy": 1,
+          "mcts": 1.2,
+          "defense": 4.25
+        }
+      },
+      "history": [
+        {
+          "ply": 1,
+          "color": 1,
+          "move": [
+            6,
+            6
+          ],
+          "coord": "G7",
+          "reason": "开局定式"
+        },
+        {
+          "ply": 2,
+          "color": 2,
+          "move": [
+            7,
+            7
+          ],
+          "coord": "H8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 3,
+          "color": 1,
+          "move": [
+            6,
+            7
+          ],
+          "coord": "H7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 4,
+          "color": 2,
+          "move": [
+            7,
+            6
+          ],
+          "coord": "G8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 5,
+          "color": 1,
+          "move": [
+            6,
+            8
+          ],
+          "coord": "I7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 6,
+          "color": 2,
+          "move": [
+            7,
+            8
+          ],
+          "coord": "I8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 7,
+          "color": 1,
+          "move": [
+            6,
+            5
+          ],
+          "coord": "F7",
+          "reason": "Hybrid 制造双重威胁"
+        },
+        {
+          "ply": 8,
+          "color": 2,
+          "move": [
+            6,
+            4
+          ],
+          "coord": "E7",
+          "reason": "Hybrid 封堵直接胜点"
+        },
+        {
+          "ply": 9,
+          "color": 1,
+          "move": [
+            6,
+            9
+          ],
+          "coord": "J7",
+          "reason": "Hybrid 直取胜点"
+        }
+      ]
+    },
+    {
+      "round": 17,
+      "winner": 1,
+      "plies": 9,
+      "reason": "Hybrid 直取胜点",
+      "blackLevel": 2,
+      "whiteEvolution": {
+        "generation": 14,
+        "sims": 18,
+        "weights": {
+          "winPoint": 240000,
+          "oppWinPenalty": 2500000,
+          "doubleThreat": 1200000,
+          "center": 3,
+          "policy": 1,
+          "mcts": 1.2,
+          "defense": 4.5
+        }
+      },
+      "history": [
+        {
+          "ply": 1,
+          "color": 1,
+          "move": [
+            8,
+            8
+          ],
+          "coord": "I9",
+          "reason": "开局定式"
+        },
+        {
+          "ply": 2,
+          "color": 2,
+          "move": [
+            7,
+            7
+          ],
+          "coord": "H8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 3,
+          "color": 1,
+          "move": [
+            7,
+            8
+          ],
+          "coord": "I8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 4,
+          "color": 2,
+          "move": [
+            6,
+            7
+          ],
+          "coord": "H7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 5,
+          "color": 1,
+          "move": [
+            6,
+            8
+          ],
+          "coord": "I7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 6,
+          "color": 2,
+          "move": [
+            5,
+            7
+          ],
+          "coord": "H6",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 7,
+          "color": 1,
+          "move": [
+            5,
+            8
+          ],
+          "coord": "I6",
+          "reason": "Hybrid 制造双重威胁"
+        },
+        {
+          "ply": 8,
+          "color": 2,
+          "move": [
+            4,
+            8
+          ],
+          "coord": "I5",
+          "reason": "Hybrid 封堵直接胜点"
+        },
+        {
+          "ply": 9,
+          "color": 1,
+          "move": [
+            9,
+            8
+          ],
+          "coord": "I10",
+          "reason": "Hybrid 直取胜点"
+        }
+      ]
+    },
+    {
+      "round": 18,
+      "winner": 1,
+      "plies": 9,
+      "reason": "Hybrid 直取胜点",
+      "blackLevel": 2,
+      "whiteEvolution": {
+        "generation": 15,
+        "sims": 18,
+        "weights": {
+          "winPoint": 240000,
+          "oppWinPenalty": 2500000,
+          "doubleThreat": 1200000,
+          "center": 3,
+          "policy": 1,
+          "mcts": 1.2,
+          "defense": 4.75
+        }
+      },
+      "history": [
+        {
+          "ply": 1,
+          "color": 1,
+          "move": [
+            6,
+            8
+          ],
+          "coord": "I7",
+          "reason": "开局定式"
+        },
+        {
+          "ply": 2,
+          "color": 2,
+          "move": [
+            7,
+            7
+          ],
+          "coord": "H8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 3,
+          "color": 1,
+          "move": [
+            6,
+            7
+          ],
+          "coord": "H7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 4,
+          "color": 2,
+          "move": [
+            7,
+            6
+          ],
+          "coord": "G8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 5,
+          "color": 1,
+          "move": [
+            6,
+            6
+          ],
+          "coord": "G7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 6,
+          "color": 2,
+          "move": [
+            7,
+            8
+          ],
+          "coord": "I8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 7,
+          "color": 1,
+          "move": [
+            6,
+            5
+          ],
+          "coord": "F7",
+          "reason": "Hybrid 制造双重威胁"
+        },
+        {
+          "ply": 8,
+          "color": 2,
+          "move": [
+            6,
+            4
+          ],
+          "coord": "E7",
+          "reason": "Hybrid 封堵直接胜点"
+        },
+        {
+          "ply": 9,
+          "color": 1,
+          "move": [
+            6,
+            9
+          ],
+          "coord": "J7",
+          "reason": "Hybrid 直取胜点"
+        }
+      ]
+    },
+    {
+      "round": 19,
+      "winner": 1,
+      "plies": 9,
+      "reason": "Hybrid 直取胜点",
+      "blackLevel": 2,
+      "whiteEvolution": {
+        "generation": 16,
+        "sims": 18,
+        "weights": {
+          "winPoint": 240000,
+          "oppWinPenalty": 2500000,
+          "doubleThreat": 1200000,
+          "center": 3,
+          "policy": 1,
+          "mcts": 1.2,
+          "defense": 5
+        }
+      },
+      "history": [
+        {
+          "ply": 1,
+          "color": 1,
+          "move": [
+            8,
+            6
+          ],
+          "coord": "G9",
+          "reason": "开局定式"
+        },
+        {
+          "ply": 2,
+          "color": 2,
+          "move": [
+            7,
+            7
+          ],
+          "coord": "H8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 3,
+          "color": 1,
+          "move": [
+            7,
+            6
+          ],
+          "coord": "G8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 4,
+          "color": 2,
+          "move": [
+            6,
+            7
+          ],
+          "coord": "H7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 5,
+          "color": 1,
+          "move": [
+            6,
+            6
+          ],
+          "coord": "G7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 6,
+          "color": 2,
+          "move": [
+            5,
+            7
+          ],
+          "coord": "H6",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 7,
+          "color": 1,
+          "move": [
+            5,
+            6
+          ],
+          "coord": "G6",
+          "reason": "Hybrid 制造双重威胁"
+        },
+        {
+          "ply": 8,
+          "color": 2,
+          "move": [
+            4,
+            6
+          ],
+          "coord": "G5",
+          "reason": "Hybrid 封堵直接胜点"
+        },
+        {
+          "ply": 9,
+          "color": 1,
+          "move": [
+            9,
+            6
+          ],
+          "coord": "G10",
+          "reason": "Hybrid 直取胜点"
+        }
+      ]
+    },
+    {
+      "round": 20,
+      "winner": 1,
+      "plies": 9,
+      "reason": "Hybrid 直取胜点",
+      "blackLevel": 2,
+      "whiteEvolution": {
+        "generation": 17,
+        "sims": 18,
+        "weights": {
+          "winPoint": 240000,
+          "oppWinPenalty": 2500000,
+          "doubleThreat": 1200000,
+          "center": 3,
+          "policy": 1,
+          "mcts": 1.2,
+          "defense": 5
+        }
+      },
+      "history": [
+        {
+          "ply": 1,
+          "color": 1,
+          "move": [
+            7,
+            5
+          ],
+          "coord": "F8",
+          "reason": "开局定式"
+        },
+        {
+          "ply": 2,
+          "color": 2,
+          "move": [
+            7,
+            7
+          ],
+          "coord": "H8",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 3,
+          "color": 1,
+          "move": [
+            6,
+            6
+          ],
+          "coord": "G7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 4,
+          "color": 2,
+          "move": [
+            6,
+            7
+          ],
+          "coord": "H7",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 5,
+          "color": 1,
+          "move": [
+            5,
+            7
+          ],
+          "coord": "H6",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 6,
+          "color": 2,
+          "move": [
+            5,
+            6
+          ],
+          "coord": "G6",
+          "reason": "Hybrid PUCT 选点"
+        },
+        {
+          "ply": 7,
+          "color": 1,
+          "move": [
+            4,
+            8
+          ],
+          "coord": "I5",
+          "reason": "Hybrid 制造双重威胁"
+        },
+        {
+          "ply": 8,
+          "color": 2,
+          "move": [
+            3,
+            9
+          ],
+          "coord": "J4",
+          "reason": "Hybrid 封堵直接胜点"
+        },
+        {
+          "ply": 9,
+          "color": 1,
+          "move": [
+            8,
+            4
+          ],
+          "coord": "E9",
+          "reason": "Hybrid 直取胜点"
+        }
+      ]
+    }
+  ],
+  "score": {
+    "black": 18,
+    "white": 2,
+    "draw": 0
+  }
+}
